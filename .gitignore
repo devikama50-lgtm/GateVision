@@ -1,0 +1,33 @@
+# Environment and secrets
+.env
+.env.*
+
+# Python environments
+venv/
+venv-py315-backup/
+.venv/
+
+# Model files
+models/
+*.pt
+*.pth
+*.onnx
+
+# PaddleOCR and YOLO caches
+.paddlex/
+.paddlex_cache/
+.ultralytics/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Private data
+*.csv
+*.xlsx
+
+# IDE files
+.vscode/
+
+# Logs
+*.log
